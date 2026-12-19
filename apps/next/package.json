@@ -6,7 +6,7 @@
 		"dev": "next dev",
 		"build": "next build",
 		"start": "next start",
-		"typecheck": "next typegen && tsc --noEmit",
+		"typecheck": "next typegen && bun check",
 		"clean": "rm -rf node_modules .next .open-next .wrangler",
 		"licenses": "bunx license-report >| '../../packages/app/lib/licenses/web.json'",
 		"preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",

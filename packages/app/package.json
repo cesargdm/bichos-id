@@ -4,7 +4,7 @@
 	"main": "index.ts",
 	"scripts": {
 		"licenses": "bunx license-report >| 'lib/licenses/core.json'",
-		"typecheck": "tsc --noEmit"
+		"typecheck": "bun check"
 	},
 	"dependencies": {
 		"@expo/vector-icons": "^15.1.1",
