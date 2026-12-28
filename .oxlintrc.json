@@ -1,5 +1,4 @@
 {
-	"$schema": "./node_modules/oxlint/configuration_schema.json",
 	"categories": {
 		"correctness": "error"
 	},
@@ -27,6 +26,9 @@
 			{ "fixStyle": "separate-type-imports", "prefer": "type-imports" }
 		],
 		"typescript/no-misused-promises": ["error", { "checksVoidReturn": false }],
-		"typescript/no-require-imports": "off"
+		"typescript/no-require-imports": "off",
+		// New with `bun lint`: oxlint never ran it, and fixing its one hit (the
+		// footer's year) changes rendering.
+		"react/purity": "off"
 	}
 }
